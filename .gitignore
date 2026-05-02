@@ -1,0 +1,12 @@
+# large generated datasets — regenerate with conv.py / conv_split.py
+datasets/
+training_out/
+
+# keep the small demo images under docs/ (not ignored)
+
+# python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
